@@ -1,0 +1,38 @@
+Algorithme AnalysePhrase
+
+Variables :
+    c : caractère
+    nbCar : entier ← 0
+    nbMots : entier ← 1
+    nbVoy : entier ← 0
+
+Début
+
+    Lire(c)
+
+    Tant que c ≠ '.' faire
+
+        // Compter les caractères
+        nbCar ← nbCar + 1
+        Ecrire("Longueur : ", nbCar)
+
+        // Compter les mots (chaque espace indique un nouveau mot)
+        Si c = ' ' alors
+            nbMots ← nbMots + 1
+             Ecrire("Nombre de mots : ", nbMots)
+        FinSi
+
+        // Compter les voyelles
+        Si c = 'a' ou c = 'e' ou c = 'i' ou c = 'o' ou c = 'u' ou
+           c = 'A' ou c = 'E' ou c = 'I' ou c = 'O' ou c = 'U' alors
+            nbVoy ← nbVoy + 1
+            Ecrire("Nombre de voyelles : ", nbVoy)
+        FinSi
+
+        Lire(c)
+
+    FinTantQue
+
+    
+Fin
+
